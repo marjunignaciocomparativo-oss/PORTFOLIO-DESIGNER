@@ -477,7 +477,7 @@ main {
 
 .navbar-link {
   color: var(--light-gray);
-  font-size: 30px;
+  font-size: 20px;
   padding: 10px 7px;
   transition: color var(--transition-1);
 }
